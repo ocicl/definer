@@ -6,7 +6,7 @@ programmer to nicely reuse some common "definition" idioms.
 
 |---------+--------------------------------------------------------|
 | source  | git:https://gitlab.common-lisp.net/definer/definer.git |
-| commit  | 498c3ff                                                |
+| commit  | 31734e5                                                |
 | systems | definer                                                |
 |---------+--------------------------------------------------------|
  
